@@ -1,0 +1,11 @@
+.picker { margin: 1rem 0; }
+.slots { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.slot {
+  background: #f1f5f9;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.slot.active { background: #2563eb; color: white; }
+.slot:disabled { opacity: 0.5; cursor: not-allowed; }

@@ -1,0 +1,276 @@
+.aboutPage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  min-height: calc(100vh - 140px);
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.missionSection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.missionCard {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+}
+
+.missionCard:hover {
+  transform: translateY(-5px);
+}
+
+.missionIcon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.missionCard h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.missionCard p {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.statsSection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  background: white;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2563eb;
+  display: block;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.timelineSection {
+  margin-bottom: 3rem;
+}
+
+.timelineSection h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 2rem;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #3b82f6;
+  border: 2px solid white;
+}
+
+.timelineYear {
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 0.3rem;
+}
+
+.timelineContent h4 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.timelineContent p {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.teamSection {
+  margin-bottom: 3rem;
+}
+
+.teamSection h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.teamCard {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.teamCard:hover {
+  transform: translateY(-5px);
+}
+
+.teamIcon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.teamCard h4 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.teamRole {
+  font-size: 0.75rem;
+  color: #3b82f6;
+  margin-bottom: 0.5rem;
+}
+
+.teamBio {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.testimonials {
+  margin-bottom: 3rem;
+}
+
+.testimonials h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.testimonialCard {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.quoteIcon {
+  font-size: 3rem;
+  color: #cbd5e1;
+  position: absolute;
+  top: 0.5rem;
+  left: 1rem;
+  opacity: 0.3;
+}
+
+.testimonialCard p {
+  font-size: 0.9rem;
+  color: #334155;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.patientInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.patientInfo span {
+  color: #f59e0b;
+}
+
+.ctaSection {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+  color: white;
+}
+
+.ctaSection h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.ctaSection p {
+  margin-bottom: 1rem;
+}
+
+.ctaBtn {
+  display: inline-block;
+  background: white;
+  color: #2563eb;
+  padding: 0.7rem 2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .missionSection, .statsSection, .teamGrid, .testimonialGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .missionSection, .statsSection, .teamGrid, .testimonialGrid {
+    grid-template-columns: 1fr;
+  }
+}

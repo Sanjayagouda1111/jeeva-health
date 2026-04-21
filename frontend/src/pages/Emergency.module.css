@@ -1,0 +1,474 @@
+.emergencyPage {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  padding: 80px 24px 40px;
+}
+
+.emergencyHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.emergencyIcon {
+  font-size: 64px;
+  animation: pulse 1.5s infinite;
+}
+
+.emergencyHeader h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #dc2626;
+  margin: 16px 0 8px;
+}
+
+.emergencyHeader p {
+  font-size: 18px;
+  color: #475569;
+}
+
+.emergencyNumbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.numberCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.numberCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  background: #dc2626;
+  color: white;
+}
+
+.numberCard:hover .numberInfo {
+  color: white;
+}
+
+.numberIcon {
+  font-size: 40px;
+}
+
+.numberInfo {
+  flex: 1;
+}
+
+.numberLabel {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.numberValue {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.locationCard {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.locationHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.locationHeader span {
+  font-size: 28px;
+}
+
+.locationHeader h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.locationInfo p {
+  margin: 8px 0;
+  font-family: monospace;
+}
+
+.refreshLocation {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.locationLoading {
+  text-align: center;
+  padding: 20px;
+}
+
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e2e8f0;
+  border-top-color: #dc2626;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 16px;
+}
+
+.sosSection {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.sosButton {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  border: none;
+  padding: 24px 48px;
+  border-radius: 60px;
+  font-size: 24px;
+  font-weight: 800;
+  color: white;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s;
+  animation: pulse 2s infinite;
+  box-shadow: 0 20px 25px -5px rgba(220, 38, 38, 0.3);
+}
+
+.sosButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 30px -5px rgba(220, 38, 38, 0.4);
+}
+
+.sosNote {
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.nearbySection {
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.nearbySection h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hospitalsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.hospitalCard {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+.hospitalCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.hospitalIcon {
+  font-size: 48px;
+}
+
+.hospitalInfo {
+  flex: 1;
+}
+
+.hospitalInfo h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hospitalInfo p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.directionBtn {
+  margin-top: 8px;
+  padding: 6px 16px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.instructionsSection {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.instructionsSection h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.instructionsSection ul {
+  list-style: none;
+  padding: 0;
+}
+
+.instructionsSection li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+}
+
+.instructionsSection li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: 700;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+.sosModal {
+  background: white;
+  border-radius: 28px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow: auto;
+  animation: slideUp 0.4s ease;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  color: white;
+  border-radius: 28px 28px 0 0;
+}
+
+.modalHeader h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.closeModal {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.closeModal:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.formGroup select,
+.formGroup textarea,
+.formGroup input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.formGroup select:focus,
+.formGroup textarea:focus,
+.formGroup input:focus {
+  outline: none;
+  border-color: #dc2626;
+}
+
+.locationPreview {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 16px 0;
+  font-size: 12px;
+}
+
+.warningBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fef3c7;
+  border-radius: 12px;
+  margin-top: 16px;
+}
+
+.warningBox span {
+  font-size: 24px;
+}
+
+.warningBox p {
+  font-size: 12px;
+  color: #92400e;
+}
+
+.modalFooter {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cancelBtn, .sendSOSBtn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cancelBtn {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.sendSOSBtn {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+  color: white;
+}
+
+.sendSOSBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+.sendSOSBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Animations */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .emergencyHeader h1 {
+    font-size: 32px;
+  }
+  
+  .sosButton {
+    font-size: 18px;
+    padding: 18px 32px;
+  }
+  
+  .emergencyNumbers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .emergencyNumbers {
+    grid-template-columns: 1fr;
+  }
+  
+  .hospitalCard {
+    flex-direction: column;
+    text-align: center;
+  }
+}

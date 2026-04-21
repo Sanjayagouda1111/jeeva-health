@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Database files
+*.sqlite
+*.sqlite-journal
+backend/database/*.sqlite
+database/*.sqlite
+
+# Build files
+dist/
+build/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/uploads/
+backend/temp/
+backend/logs/
+
+# Frontend
+frontend/.env
+frontend/build/
+frontend/dist/
+frontend/.vite/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
